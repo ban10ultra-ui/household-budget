@@ -1,0 +1,20 @@
+The Kitchen Table — Household Budget
+=====================================
+
+Build & run (no build step; the site is static files under app/):
+
+  Serve app/ locally and open it in a browser:
+    cd app && python3 -m http.server 8080
+    # then open http://localhost:8080
+
+  Hand the entry in (Node 22+, standard library only):
+    mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+    # writes out/app/, out/screenshots/ and out/dossier.json
+
+Validate:
+  - node --check on the app's modules is not needed (ES modules); the browser
+    run is the check: open every page, add a transaction, change a budget,
+    mark a bill paid, add funds to a goal — all update at once, with no
+    console errors and no network requests.
+  - Screenshots in screenshots/ are real renders of the site (desktop
+    dashboard, budget planner, transactions, phone dashboard).
