@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Kitchen Table — a household budget site that runs offline. Plan envelopes, track spending, pay bills and grow savings goals, all in your browser.">
+  <title>The Kitchen Table — Household Budget</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">▦</span>
+        <span><b>The Kitchen Table</b><small>Household budget</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a class="nav-link" href="#/">Dashboard</a>
+        <a class="nav-link" href="#/transactions">Transactions</a>
+        <a class="nav-link" href="#/budget">Budget</a>
+        <a class="nav-link" href="#/bills">Bills</a>
+        <a class="nav-link" href="#/goals">Goals</a>
+        <a class="nav-link" href="#/reports">Reports</a>
+        <a class="nav-link" href="#/settings">Settings</a>
+      </nav>
+      <p class="header-meta"><span id="household-name">The Rivera Household</span><span id="month-label">November 2026</span></p>
+    </div>
+  </header>
+
+  <main id="view" class="page"></main>
+
+  <footer class="site-footer">
+    <p>The Kitchen Table runs entirely offline, from its own files. Your money stays in this browser — no account, no tracking, no network requests.</p>
+    <p><a href="#/settings">Settings</a> · <a href="#/reports">Reports</a> · <a href="#/budget">Budget planner</a></p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
